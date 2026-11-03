@@ -15,11 +15,11 @@ Software engineer building distributed systems and the AI agents on top.<br>
 
 ## 🛠️ What I'm building
 
-- 📰 **[proomt](https://proomt.com)**: a ranked feed of engineering blogs and research papers, with an LLM summary for every post.
-- ⚙️ **[Valka](https://github.com/IWhitebird/Valka)**: a distributed task queue in Rust that only needs an S3 bucket. Many nodes share one bucket, and the protocol is checked in TLA+.
-- 🚨 **[Rootpath](https://github.com/IWhitebird/rootpath)**: an on-call agent that follows a service dependency graph to find the change behind an alert. *In progress.*
+- 📰 **[proomt](https://proomt.com)**: the best engineering blogs and papers in one place, summarized and ranked.
+- ⚙️ **[Valka](https://github.com/IWhitebird/Valka)**: a task queue in Rust that runs on just an S3 bucket, no database needed.
+- 🚨 **[Rootpath](https://github.com/IWhitebird/rootpath)**: an AI agent that finds what actually caused an alert. *In progress.*
 - ✍️ **[Zimacs](https://github.com/IWhitebird/Zimacs)**: a desktop text editor in Zig that also [runs in the browser](https://zimacs.iwhitebird.com).
-- 🧬 **[Gor](https://github.com/IWhitebird/Gor)**: an interpreted programming language in Go with no dependencies, plus an [online playground](https://gorlang.vercel.app/).
+- 🧬 **[Gor](https://github.com/IWhitebird/Gor)**: a small programming language written in Go, with an [online playground](https://gorlang.vercel.app/).
 
 ## ⚡ Stack
 
