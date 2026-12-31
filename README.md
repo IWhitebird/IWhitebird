@@ -17,7 +17,7 @@ Software engineer building distributed systems and the AI agents on top.<br>
 
 - 📰 **[proomt](https://proomt.com)**: the best engineering blogs and papers in one place, summarized and ranked.
 - ⚙️ **[Valka](https://github.com/IWhitebird/Valka)**: a task queue in Rust that runs on just an S3 bucket, no database needed.
-- 🚨 **[Rootpath](https://github.com/IWhitebird/rootpath)**: an AI agent that finds what actually caused an alert. *In progress.*
+- 🤖 **[claude-jr](https://github.com/IWhitebird/claude-jr)**: a small coding agent for the terminal, written in Rust, that works with any model.
 - ✍️ **[Zimacs](https://github.com/IWhitebird/Zimacs)**: a desktop text editor in Zig that also [runs in the browser](https://zimacs.iwhitebird.com).
 - 🧬 **[Gor](https://github.com/IWhitebird/Gor)**: a small programming language written in Go, with an [online playground](https://gorlang.vercel.app/).
 
